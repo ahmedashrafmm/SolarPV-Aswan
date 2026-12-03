@@ -1,4 +1,3 @@
-[README  Solar .md](https://github.com/user-attachments/files/30081378/README.Solar.md)
 # Solar PV Power Prediction in Aswan Using Machine Learning
 
 An end-to-end machine learning pipeline that predicts solar photovoltaic (PV) power output in **Aswan, Egypt** from historical weather data. The project covers the full data science workflow — preprocessing, exploratory data analysis, statistical hypothesis testing, feature selection, dimensionality reduction, and comparison of classical ML, regression, and neural network models.
